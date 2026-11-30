@@ -5862,7 +5862,11 @@ and checking the program's stdout, stderr, and exit code.
    implementations or syntaxes, make sure to nail down the details in the
    issue.
 
-3. Clone `just` and start hacking. The best workflow is to have the code you're
+3. Clone `just` and start hacking. Most recipes in the `justfile` use
+   [cargo-limit](https://github.com/cargo-limit/cargo-limit) commands, such as
+   `cargo lrun` and `cargo ltest`, so install it with `cargo install
+   cargo-limit`, or run `just install-dev-deps` to install it along with the
+   other development dependencies. The best workflow is to have the code you're
    working on in an editor alongside a job that re-runs tests whenever a file
    changes. You can run such a job by installing
    [cargo-watch](https://github.com/watchexec/cargo-watch) with `cargo install
